@@ -3,6 +3,12 @@
 Writes the roast line to /output/entry.txt (or $MAKEFUN_OUTPUT_DIR/entry.txt).
 Stdlib only. No trailing newline: the gate counts 1-160 characters, and the
 line itself is 156 characters.
+
+The joke's angle: it grants the hype its premise — a tireless agent that
+never sleeps — then undercuts it in one turn, because the "autonomous"
+worker still wakes its owner at 3am over the most basic deploy question,
+and ends on the red-button image of an agent that must never be left
+unsupervised.
 """
 
 import os
